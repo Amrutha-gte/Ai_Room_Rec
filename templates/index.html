@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get personalized AI-powered retreat and room recommendations for your wellness journey">
+    <meta name="keywords" content="AI, wellness, retreat, recommendation, mental health, yoga">
+    <title>AI Retreat Recommendation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <script>
+        function toggleText(selectId, inputId) {
+            const select = document.getElementById(selectId);
+            const input = document.getElementById(inputId);
+            input.style.display = (select.value === "Other") ? "block" : "none";
+        }
+
+        function showTooltip(element, text) {
+            const tooltip = document.createElement('div');
+            tooltip.className = 'tooltip';
+            tooltip.textContent = text;
+            document.body.appendChild(tooltip);
+
+            const rect = element.getBoundingClientRect();
+            tooltip.style.left = rect.left + (rect.width / 2) - (tooltip.offsetWidth / 2) + 'px';
+            tooltip.style.top = rect.top - tooltip.offsetHeight - 10 + 'px';
+
+            setTimeout(() => {
+                if (tooltip.parentNode) {
+                    tooltip.parentNode.removeChild(tooltip);
+                }
+            }, 3000);
+        }
+
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+            const icon = document.querySelector('.dark-mode-toggle i');
+            icon.classList.toggle('fa-moon');
+            icon.classList.toggle('fa-sun');
+        }
+
+        function showLoading() {
+            document.querySelector('.loading-overlay').style.display = 'flex';
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add loading to form submission
+            const form = document.querySelector('.retreat-form');
+            form.addEventListener('submit', showLoading);
+
+            // Initialize progress bar
+            updateProgress();
+
+            // Show result with animation if it exists
+            showResultWithAnimation();
+        });
+
+        function updateProgress() {
+            const formGroups = document.querySelectorAll('.form-group');
+            const selects = document.querySelectorAll('select[required]');
+            const inputs = document.querySelectorAll('input[required]');
+            let filled = 0;
+            let total = selects.length + inputs.length;
+
+            selects.forEach(select => {
+                if (select.value) filled++;
+            });
+            inputs.forEach(input => {
+                if (input.value) filled++;
+            });
+
+            const progress = (filled / total) * 100;
+            document.querySelector('.progress-bar').style.width = progress + '%';
+        }
+
+        function showResultWithAnimation() {
+            const resultCard = document.getElementById('resultCard');
+            if (resultCard) {
+                // Small delay to ensure page is fully loaded
+                setTimeout(() => {
+                    resultCard.style.display = 'block';
+                    resultCard.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'center'
+                    });
+                }, 300);
+            }
+        }
+
+        function validateForm() {
+            const budget = document.querySelector('input[name="budget"]');
+            const duration = document.querySelector('input[name="duration"]');
+
+            // Clear previous error messages
+            const existingError = document.querySelector('.error-message');
+            if (existingError) {
+                existingError.remove();
+            }
+
+            let isValid = true;
+            let errorMessage = '';
+
+            // Validate budget
+            if (!budget.value || budget.value.trim() === '') {
+                isValid = false;
+                errorMessage = 'Please enter your budget per day.';
+                budget.focus();
+            }
+            // Validate duration
+            else if (!duration.value || duration.value.trim() === '') {
+                isValid = false;
+                errorMessage = 'Please enter your stay duration.';
+                duration.focus();
+            }
+            // Validate numeric values
+            else if (isNaN(parseFloat(budget.value)) || parseFloat(budget.value) <= 0) {
+                isValid = false;
+                errorMessage = 'Please enter a valid budget amount greater than 0.';
+                budget.focus();
+            }
+            else if (isNaN(parseFloat(duration.value)) || parseFloat(duration.value) <= 0) {
+                isValid = false;
+                errorMessage = 'Please enter a valid duration greater than 0.';
+                duration.focus();
+            }
+
+            if (!isValid) {
+                // Show error message
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'error-message';
+                errorDiv.innerHTML = `⚠️ ${errorMessage}`;
+
+                // Insert error message before the result section
+                const container = document.querySelector('.container');
+                const resultCard = document.getElementById('resultCard');
+                if (resultCard) {
+                    container.insertBefore(errorDiv, resultCard);
+                } else {
+                    container.appendChild(errorDiv);
+                }
+
+                // Scroll to error message
+                errorDiv.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'center'
+                });
+
+                return false; // Prevent form submission
+            }
+
+            return true; // Allow form submission
+        }
+
+        // Update progress on input change
+        document.addEventListener('change', updateProgress);
+        document.addEventListener('input', updateProgress);
+    </script>
+</head>
+<body>
+
+<!-- Dark Mode Toggle -->
+<button class="dark-mode-toggle" onclick="toggleDarkMode()" aria-label="Toggle dark mode">
+    <i class="fas fa-moon"></i>
+</button>
+
+<!-- Loading Overlay -->
+<div class="loading-overlay">
+    <div class="loading-spinner">
+        <i class="fas fa-spa fa-spin"></i>
+        <p>AI is analyzing your preferences...</p>
+    </div>
+</div>
+
+<header>
+    <!-- ================= HERO ================= -->
+    <section class="hero" role="banner">
+        <div class="hero-content">
+            <h1><i class="fas fa-spa" aria-hidden="true"></i> AI Retreat & Room Recommendation</h1>
+            <p>Your personal AI wellness advisor</p>
+        </div>
+    </section>
+</header>
+
+<!-- ================= MAIN ================= -->
+<div class="container">
+
+    <div class="card">
+        <div class="card-header">
+            <h2><i class="fas fa-robot"></i> Talk to Our AI Wellness Assistant</h2>
+            <p class="subtitle">Answer a few questions to get a personalized plan</p>
+        </div>
+
+        <div class="card-body">
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar"></div>
+                <span class="progress-text">Complete the form to get your recommendation</span>
+            </div>
+
+            <form method="POST" class="retreat-form" novalidate>
+
+                <!-- Purpose of Stay -->
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-compass"></i> What is your purpose of stay?
+                        <i class="fas fa-info-circle info-icon" onclick="showTooltip(this, 'Choose the main reason for your retreat stay')"></i>
+                    </label>
+                    <select name="purpose" id="purpose"
+                            onchange="toggleText('purpose','purpose_text')" required>
+                        <option value="">Select Purpose</option>
+                        <option value="Treatment">Treatment</option>
+                        <option value="Detox">Detox</option>
+                        <option value="Relaxation">Relaxation</option>
+                        <option value="Mental Wellness">Mental Wellness</option>
+                        <option value="Yoga">Yoga & Meditation</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <input type="text" name="purpose_text" id="purpose_text"
+                           placeholder="Enter your purpose"
+                           style="display:none;">
+                </div>
+
+                <!-- Budget & Duration -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label><i class="fas fa-wallet"></i> Budget per day (₹)</label>
+                        <input type="number" name="budget" placeholder="e.g. 5000" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fas fa-calendar-days"></i> Stay duration (days)</label>
+                        <input type="number" name="duration" placeholder="e.g. 7" required>
+                    </div>
+                </div>
+
+                <!-- Health Concern -->
+                <div class="form-group">
+                    <label><i class="fas fa-heart-pulse"></i> Any health concern?</label>
+                    <select name="health" id="health"
+                            onchange="toggleText('health','health_text')" required>
+                        <option value="">Select Condition</option>
+                        <option value="None">None</option>
+                        <option value="Stress">Stress</option>
+                        <option value="Diabetes">Diabetes</option>
+                        <option value="BP">Blood Pressure</option>
+                        <option value="Back Pain">Back Pain</option>
+                        <option value="Arthritis">Arthritis</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <input type="text" name="health_text" id="health_text"
+                           placeholder="Describe your health concern"
+                           style="display:none;">
+                </div>
+
+                <!-- Room Preference -->
+                <div class="form-group">
+                    <label><i class="fas fa-bed"></i> Room preference</label>
+                    <select name="room" id="room"
+                            onchange="toggleText('room','room_text')" required>
+                        <option value="">Select Preference</option>
+                        <option value="AC">AC Room</option>
+                        <option value="Non-AC">Non-AC Room</option>
+                        <option value="Deluxe">Deluxe Room</option>
+                        <option value="Private Villa">Private Villa</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <input type="text" name="room_text" id="room_text"
+                           placeholder="Enter room preference"
+                           style="display:none;">
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="btn-primary" onclick="return validateForm()">
+                    <i class="fas fa-magic"></i> Get AI Recommendation
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- Result -->
+    {% if result %}
+    <div class="result-card" id="resultCard" style="display: none;">
+        <div class="result-header">
+            <i class="fas fa-star"></i>
+            <h3>AI Recommendation</h3>
+        </div>
+        <div class="result-content">
+            {{ result|safe }}
+        </div>
+    </div>
+    {% endif %}
+
+</div>
+
+<footer>
+    <p>&copy; 2024 AI Wellness Retreat • Powered by Machine Learning</p>
+</footer>
+
+</body>
+</html>

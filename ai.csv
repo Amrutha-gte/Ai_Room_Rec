@@ -1,0 +1,801 @@
+purpose_of_stay,health_condition,room_preference,budget_per_day,stay_duration,recommended_room_type,recommended_package,recommended_duration
+Treatment,Back Pain,Private Villa,9461,16,Deluxe Healing Room,Panchakarma Therapy,16
+Relaxation,Back Pain,Private Villa,8493,13,Private Villa,Relaxation & Spa Package,13
+Mental Wellness,Back Pain,AC,11752,4,AC Quiet Room,Mind Healing Program,7
+Treatment,BP,Non-AC,11440,16,Deluxe Healing Room,Panchakarma Therapy,16
+Treatment,BP,Deluxe,4072,6,Deluxe Healing Room,Panchakarma Therapy,7
+Detox,Back Pain,AC,10110,18,AC Wellness Room,Ayurvedic Detox Program,18
+Yoga,Stress,Non-AC,5965,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Relaxation,Arthritis,AC,3755,11,Private Villa,Relaxation & Spa Package,11
+Relaxation,None,Private Villa,6012,3,Private Villa,Relaxation & Spa Package,7
+Treatment,Arthritis,AC,5503,19,Deluxe Healing Room,Panchakarma Therapy,19
+Yoga,Diabetes,Non-AC,7808,15,Non-AC Nature Room,Yoga & Meditation Retreat,15
+Yoga,Stress,Deluxe,5096,5,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,Back Pain,Private Villa,5050,10,AC Wellness Room,Ayurvedic Detox Program,10
+Detox,Back Pain,Private Villa,9676,3,AC Wellness Room,Ayurvedic Detox Program,7
+Relaxation,None,Private Villa,5773,13,Private Villa,Relaxation & Spa Package,13
+Detox,Back Pain,AC,7657,20,AC Wellness Room,Ayurvedic Detox Program,20
+Treatment,Diabetes,Non-AC,10308,19,Deluxe Healing Room,Panchakarma Therapy,19
+Mental Wellness,Back Pain,Non-AC,7807,7,AC Quiet Room,Mind Healing Program,7
+Mental Wellness,Back Pain,Non-AC,6849,10,AC Quiet Room,Mind Healing Program,10
+Detox,Diabetes,Deluxe,5677,5,AC Wellness Room,Ayurvedic Detox Program,7
+Detox,Back Pain,Deluxe,9225,19,AC Wellness Room,Ayurvedic Detox Program,19
+Relaxation,Arthritis,Non-AC,9334,19,Private Villa,Relaxation & Spa Package,19
+Yoga,BP,Private Villa,11943,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Relaxation,Arthritis,AC,10792,11,Private Villa,Relaxation & Spa Package,11
+Relaxation,Stress,Deluxe,5728,14,Private Villa,Relaxation & Spa Package,14
+Relaxation,Arthritis,Private Villa,6731,10,Private Villa,Relaxation & Spa Package,10
+Mental Wellness,Stress,AC,2693,14,AC Quiet Room,Mind Healing Program,14
+Treatment,BP,AC,4974,19,Deluxe Healing Room,Panchakarma Therapy,19
+Treatment,Stress,Private Villa,3884,18,Deluxe Healing Room,Panchakarma Therapy,18
+Yoga,Diabetes,Deluxe,8245,15,Non-AC Nature Room,Yoga & Meditation Retreat,15
+Treatment,Arthritis,Private Villa,5199,3,Deluxe Healing Room,Panchakarma Therapy,7
+Yoga,Arthritis,Private Villa,6128,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Mental Wellness,Stress,Deluxe,6279,15,AC Quiet Room,Mind Healing Program,15
+Yoga,None,Private Villa,8745,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Yoga,Stress,Private Villa,5309,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Yoga,BP,Deluxe,9871,5,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,None,Private Villa,11903,13,AC Wellness Room,Ayurvedic Detox Program,13
+Treatment,BP,Non-AC,5316,20,Deluxe Healing Room,Panchakarma Therapy,20
+Treatment,Back Pain,Private Villa,6106,21,Deluxe Healing Room,Panchakarma Therapy,21
+Detox,BP,Non-AC,7985,3,AC Wellness Room,Ayurvedic Detox Program,7
+Yoga,Diabetes,Non-AC,9304,7,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,Stress,Deluxe,8976,10,AC Wellness Room,Ayurvedic Detox Program,10
+Yoga,Arthritis,Non-AC,10817,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Relaxation,Arthritis,Private Villa,9322,15,Private Villa,Relaxation & Spa Package,15
+Yoga,Diabetes,Non-AC,3748,19,Non-AC Nature Room,Yoga & Meditation Retreat,19
+Relaxation,Stress,Private Villa,10541,13,Private Villa,Relaxation & Spa Package,13
+Mental Wellness,Back Pain,Private Villa,11808,12,AC Quiet Room,Mind Healing Program,12
+Mental Wellness,None,Deluxe,6035,11,AC Quiet Room,Mind Healing Program,11
+Yoga,Stress,Deluxe,2681,18,Non-AC Nature Room,Yoga & Meditation Retreat,18
+Mental Wellness,Back Pain,AC,4933,18,AC Quiet Room,Mind Healing Program,18
+Yoga,BP,Non-AC,5318,14,Non-AC Nature Room,Yoga & Meditation Retreat,14
+Relaxation,None,Deluxe,8202,9,Private Villa,Relaxation & Spa Package,9
+Yoga,None,AC,3959,10,Non-AC Nature Room,Yoga & Meditation Retreat,10
+Detox,Back Pain,AC,10797,17,AC Wellness Room,Ayurvedic Detox Program,17
+Yoga,Arthritis,Private Villa,4193,10,Non-AC Nature Room,Yoga & Meditation Retreat,10
+Detox,BP,Deluxe,6184,12,AC Wellness Room,Ayurvedic Detox Program,12
+Yoga,BP,Deluxe,10193,10,Non-AC Nature Room,Yoga & Meditation Retreat,10
+Treatment,Arthritis,Non-AC,7420,15,Deluxe Healing Room,Panchakarma Therapy,15
+Treatment,Arthritis,Non-AC,3415,21,Deluxe Healing Room,Panchakarma Therapy,21
+Detox,Diabetes,Private Villa,3459,9,AC Wellness Room,Ayurvedic Detox Program,9
+Detox,Stress,AC,9327,16,AC Wellness Room,Ayurvedic Detox Program,16
+Relaxation,Arthritis,Deluxe,10036,8,Private Villa,Relaxation & Spa Package,8
+Relaxation,Arthritis,Private Villa,7384,17,Private Villa,Relaxation & Spa Package,17
+Treatment,Stress,Deluxe,8960,12,Deluxe Healing Room,Panchakarma Therapy,12
+Treatment,BP,Non-AC,7900,4,Deluxe Healing Room,Panchakarma Therapy,7
+Yoga,Diabetes,AC,4724,3,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Treatment,Back Pain,Deluxe,3626,19,Deluxe Healing Room,Panchakarma Therapy,19
+Yoga,BP,Non-AC,11050,3,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Treatment,None,Non-AC,10380,10,Deluxe Healing Room,Panchakarma Therapy,10
+Detox,Stress,Private Villa,7411,7,AC Wellness Room,Ayurvedic Detox Program,7
+Detox,Back Pain,AC,11699,21,AC Wellness Room,Ayurvedic Detox Program,21
+Treatment,None,Deluxe,4176,14,Deluxe Healing Room,Panchakarma Therapy,14
+Treatment,Diabetes,Private Villa,10424,21,Deluxe Healing Room,Panchakarma Therapy,21
+Treatment,Stress,AC,4720,15,Deluxe Healing Room,Panchakarma Therapy,15
+Detox,Arthritis,Non-AC,7406,12,AC Wellness Room,Ayurvedic Detox Program,12
+Mental Wellness,Back Pain,Private Villa,11889,11,AC Quiet Room,Mind Healing Program,11
+Treatment,BP,Private Villa,3435,14,Deluxe Healing Room,Panchakarma Therapy,14
+Relaxation,Arthritis,Non-AC,5053,3,Private Villa,Relaxation & Spa Package,7
+Yoga,Arthritis,Private Villa,9993,6,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Mental Wellness,Back Pain,AC,3683,7,AC Quiet Room,Mind Healing Program,7
+Relaxation,BP,Private Villa,4338,5,Private Villa,Relaxation & Spa Package,7
+Relaxation,Back Pain,Non-AC,9555,18,Private Villa,Relaxation & Spa Package,18
+Relaxation,Diabetes,Deluxe,5174,20,Private Villa,Relaxation & Spa Package,20
+Detox,BP,AC,9459,13,AC Wellness Room,Ayurvedic Detox Program,13
+Treatment,Stress,AC,4676,4,Deluxe Healing Room,Panchakarma Therapy,7
+Relaxation,Stress,AC,11332,6,Private Villa,Relaxation & Spa Package,7
+Detox,Stress,Non-AC,5746,6,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,Stress,Non-AC,3915,19,Deluxe Healing Room,Panchakarma Therapy,19
+Treatment,Back Pain,AC,7534,21,Deluxe Healing Room,Panchakarma Therapy,21
+Relaxation,Diabetes,Non-AC,7154,9,Private Villa,Relaxation & Spa Package,9
+Detox,Back Pain,Deluxe,9536,19,AC Wellness Room,Ayurvedic Detox Program,19
+Detox,Stress,AC,11062,18,AC Wellness Room,Ayurvedic Detox Program,18
+Detox,Back Pain,Deluxe,11911,13,AC Wellness Room,Ayurvedic Detox Program,13
+Treatment,Stress,Non-AC,7554,8,Deluxe Healing Room,Panchakarma Therapy,8
+Relaxation,None,Non-AC,2536,7,Private Villa,Relaxation & Spa Package,7
+Relaxation,Stress,AC,3791,15,Private Villa,Relaxation & Spa Package,15
+Detox,None,Deluxe,4889,5,AC Wellness Room,Ayurvedic Detox Program,7
+Detox,Diabetes,Private Villa,6752,9,AC Wellness Room,Ayurvedic Detox Program,9
+Detox,Diabetes,Non-AC,3577,11,AC Wellness Room,Ayurvedic Detox Program,11
+Yoga,None,Deluxe,3508,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Detox,BP,Deluxe,4688,9,AC Wellness Room,Ayurvedic Detox Program,9
+Relaxation,Diabetes,AC,5475,8,Private Villa,Relaxation & Spa Package,8
+Mental Wellness,None,Non-AC,10984,14,AC Quiet Room,Mind Healing Program,14
+Yoga,Back Pain,AC,10618,18,Non-AC Nature Room,Yoga & Meditation Retreat,18
+Detox,None,Private Villa,7379,10,AC Wellness Room,Ayurvedic Detox Program,10
+Yoga,BP,AC,7578,7,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Yoga,Diabetes,AC,9315,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Yoga,Stress,Deluxe,7501,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Relaxation,Diabetes,Private Villa,3206,8,Private Villa,Relaxation & Spa Package,8
+Relaxation,Arthritis,Private Villa,6675,8,Private Villa,Relaxation & Spa Package,8
+Mental Wellness,BP,Private Villa,8404,3,AC Quiet Room,Mind Healing Program,7
+Yoga,BP,Private Villa,11483,8,Non-AC Nature Room,Yoga & Meditation Retreat,8
+Relaxation,Diabetes,Non-AC,8691,12,Private Villa,Relaxation & Spa Package,12
+Yoga,Back Pain,AC,4190,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Yoga,Back Pain,Non-AC,9871,3,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Yoga,Back Pain,Deluxe,4699,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Yoga,Arthritis,Private Villa,9614,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Treatment,None,Private Villa,4052,13,Deluxe Healing Room,Panchakarma Therapy,13
+Detox,Arthritis,Non-AC,9174,12,AC Wellness Room,Ayurvedic Detox Program,12
+Mental Wellness,Back Pain,Deluxe,6564,19,AC Quiet Room,Mind Healing Program,19
+Yoga,Stress,Deluxe,6520,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Treatment,Diabetes,AC,4602,12,Deluxe Healing Room,Panchakarma Therapy,12
+Relaxation,None,AC,8537,6,Private Villa,Relaxation & Spa Package,7
+Mental Wellness,Arthritis,Non-AC,8659,5,AC Quiet Room,Mind Healing Program,7
+Relaxation,Arthritis,Deluxe,2923,14,Private Villa,Relaxation & Spa Package,14
+Mental Wellness,None,Private Villa,5061,15,AC Quiet Room,Mind Healing Program,15
+Treatment,Back Pain,AC,7001,15,Deluxe Healing Room,Panchakarma Therapy,15
+Yoga,Back Pain,Deluxe,6190,5,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Treatment,Arthritis,Deluxe,10012,9,Deluxe Healing Room,Panchakarma Therapy,9
+Relaxation,BP,Deluxe,4981,4,Private Villa,Relaxation & Spa Package,7
+Mental Wellness,Stress,AC,8757,10,AC Quiet Room,Mind Healing Program,10
+Detox,Back Pain,Private Villa,9007,3,AC Wellness Room,Ayurvedic Detox Program,7
+Detox,None,Non-AC,5318,14,AC Wellness Room,Ayurvedic Detox Program,14
+Relaxation,Diabetes,Deluxe,8308,16,Private Villa,Relaxation & Spa Package,16
+Yoga,None,Non-AC,6791,4,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Yoga,BP,Deluxe,7587,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Detox,Back Pain,Deluxe,2917,18,AC Wellness Room,Ayurvedic Detox Program,18
+Treatment,Arthritis,Deluxe,11638,12,Deluxe Healing Room,Panchakarma Therapy,12
+Relaxation,Diabetes,Non-AC,4626,7,Private Villa,Relaxation & Spa Package,7
+Yoga,Stress,Private Villa,10404,20,Non-AC Nature Room,Yoga & Meditation Retreat,20
+Relaxation,Diabetes,Deluxe,8624,7,Private Villa,Relaxation & Spa Package,7
+Yoga,None,Deluxe,11704,9,Non-AC Nature Room,Yoga & Meditation Retreat,9
+Relaxation,BP,Non-AC,10855,12,Private Villa,Relaxation & Spa Package,12
+Mental Wellness,BP,AC,4811,6,AC Quiet Room,Mind Healing Program,7
+Relaxation,BP,Private Villa,4353,12,Private Villa,Relaxation & Spa Package,12
+Relaxation,BP,Non-AC,3686,17,Private Villa,Relaxation & Spa Package,17
+Treatment,Stress,Private Villa,3139,7,Deluxe Healing Room,Panchakarma Therapy,7
+Treatment,Diabetes,Deluxe,5014,17,Deluxe Healing Room,Panchakarma Therapy,17
+Mental Wellness,BP,Non-AC,7212,13,AC Quiet Room,Mind Healing Program,13
+Treatment,Back Pain,AC,7127,16,Deluxe Healing Room,Panchakarma Therapy,16
+Relaxation,BP,Non-AC,10269,9,Private Villa,Relaxation & Spa Package,9
+Relaxation,Back Pain,Non-AC,8798,20,Private Villa,Relaxation & Spa Package,20
+Treatment,Arthritis,Deluxe,6302,21,Deluxe Healing Room,Panchakarma Therapy,21
+Treatment,None,AC,9919,18,Deluxe Healing Room,Panchakarma Therapy,18
+Treatment,Back Pain,Deluxe,10394,3,Deluxe Healing Room,Panchakarma Therapy,7
+Yoga,None,Non-AC,8486,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Treatment,BP,AC,4850,4,Deluxe Healing Room,Panchakarma Therapy,7
+Treatment,Arthritis,AC,7902,19,Deluxe Healing Room,Panchakarma Therapy,19
+Mental Wellness,Diabetes,Deluxe,2631,21,AC Quiet Room,Mind Healing Program,21
+Relaxation,Diabetes,Non-AC,10088,17,Private Villa,Relaxation & Spa Package,17
+Mental Wellness,None,Private Villa,4169,14,AC Quiet Room,Mind Healing Program,14
+Relaxation,Arthritis,AC,3559,12,Private Villa,Relaxation & Spa Package,12
+Mental Wellness,None,Non-AC,4914,4,AC Quiet Room,Mind Healing Program,7
+Relaxation,Arthritis,Private Villa,7530,6,Private Villa,Relaxation & Spa Package,7
+Treatment,Stress,Private Villa,5737,17,Deluxe Healing Room,Panchakarma Therapy,17
+Relaxation,Stress,Deluxe,4593,9,Private Villa,Relaxation & Spa Package,9
+Detox,BP,Deluxe,2994,21,AC Wellness Room,Ayurvedic Detox Program,21
+Treatment,Diabetes,Private Villa,8521,13,Deluxe Healing Room,Panchakarma Therapy,13
+Mental Wellness,BP,Private Villa,4413,13,AC Quiet Room,Mind Healing Program,13
+Mental Wellness,Stress,Private Villa,6400,7,AC Quiet Room,Mind Healing Program,7
+Treatment,Diabetes,Private Villa,2700,13,Deluxe Healing Room,Panchakarma Therapy,13
+Detox,Arthritis,Deluxe,9134,19,AC Wellness Room,Ayurvedic Detox Program,19
+Mental Wellness,BP,Deluxe,4189,13,AC Quiet Room,Mind Healing Program,13
+Relaxation,Back Pain,Deluxe,9762,3,Private Villa,Relaxation & Spa Package,7
+Detox,Back Pain,Non-AC,8829,16,AC Wellness Room,Ayurvedic Detox Program,16
+Mental Wellness,Back Pain,Deluxe,5974,11,AC Quiet Room,Mind Healing Program,11
+Yoga,Stress,Deluxe,7190,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Detox,None,Deluxe,10356,15,AC Wellness Room,Ayurvedic Detox Program,15
+Yoga,None,AC,5151,6,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Mental Wellness,BP,Non-AC,7386,6,AC Quiet Room,Mind Healing Program,7
+Detox,Back Pain,AC,9767,8,AC Wellness Room,Ayurvedic Detox Program,8
+Mental Wellness,Arthritis,Private Villa,6008,4,AC Quiet Room,Mind Healing Program,7
+Relaxation,Back Pain,Deluxe,5347,13,Private Villa,Relaxation & Spa Package,13
+Relaxation,Back Pain,Private Villa,5408,8,Private Villa,Relaxation & Spa Package,8
+Relaxation,Diabetes,Non-AC,11929,12,Private Villa,Relaxation & Spa Package,12
+Relaxation,Stress,Deluxe,6786,16,Private Villa,Relaxation & Spa Package,16
+Detox,Diabetes,Private Villa,9191,9,AC Wellness Room,Ayurvedic Detox Program,9
+Yoga,None,Non-AC,5731,5,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Yoga,Arthritis,Non-AC,3804,10,Non-AC Nature Room,Yoga & Meditation Retreat,10
+Relaxation,BP,Deluxe,9209,12,Private Villa,Relaxation & Spa Package,12
+Treatment,Stress,Non-AC,9070,15,Deluxe Healing Room,Panchakarma Therapy,15
+Yoga,Diabetes,Deluxe,7624,7,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Treatment,BP,Non-AC,6490,11,Deluxe Healing Room,Panchakarma Therapy,11
+Yoga,BP,AC,6418,15,Non-AC Nature Room,Yoga & Meditation Retreat,15
+Mental Wellness,Diabetes,Private Villa,5367,19,AC Quiet Room,Mind Healing Program,19
+Relaxation,Diabetes,AC,3090,4,Private Villa,Relaxation & Spa Package,7
+Detox,Back Pain,Private Villa,8584,7,AC Wellness Room,Ayurvedic Detox Program,7
+Detox,Back Pain,Deluxe,6584,19,AC Wellness Room,Ayurvedic Detox Program,19
+Yoga,Stress,AC,3295,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Mental Wellness,BP,Private Villa,6697,13,AC Quiet Room,Mind Healing Program,13
+Treatment,None,Deluxe,6557,16,Deluxe Healing Room,Panchakarma Therapy,16
+Relaxation,Arthritis,Deluxe,7679,9,Private Villa,Relaxation & Spa Package,9
+Mental Wellness,Arthritis,Deluxe,3542,15,AC Quiet Room,Mind Healing Program,15
+Relaxation,Stress,Private Villa,5872,14,Private Villa,Relaxation & Spa Package,14
+Yoga,Arthritis,Private Villa,11074,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Treatment,Arthritis,Deluxe,2887,13,Deluxe Healing Room,Panchakarma Therapy,13
+Relaxation,None,Private Villa,3292,12,Private Villa,Relaxation & Spa Package,12
+Yoga,BP,Private Villa,2903,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Relaxation,Back Pain,AC,9591,11,Private Villa,Relaxation & Spa Package,11
+Detox,Back Pain,Deluxe,7040,5,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,Back Pain,Deluxe,6613,6,Deluxe Healing Room,Panchakarma Therapy,7
+Treatment,Diabetes,Private Villa,11322,12,Deluxe Healing Room,Panchakarma Therapy,12
+Relaxation,BP,AC,7637,13,Private Villa,Relaxation & Spa Package,13
+Yoga,Stress,Private Villa,3413,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Yoga,Arthritis,Deluxe,9706,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Relaxation,None,Non-AC,8523,19,Private Villa,Relaxation & Spa Package,19
+Yoga,Stress,Private Villa,8961,6,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Yoga,Back Pain,Private Villa,11053,20,Non-AC Nature Room,Yoga & Meditation Retreat,20
+Detox,BP,Private Villa,8463,3,AC Wellness Room,Ayurvedic Detox Program,7
+Relaxation,None,AC,4254,16,Private Villa,Relaxation & Spa Package,16
+Detox,None,AC,8000,13,AC Wellness Room,Ayurvedic Detox Program,13
+Relaxation,Back Pain,Non-AC,10885,6,Private Villa,Relaxation & Spa Package,7
+Detox,Stress,Private Villa,3581,12,AC Wellness Room,Ayurvedic Detox Program,12
+Treatment,BP,Deluxe,8049,8,Deluxe Healing Room,Panchakarma Therapy,8
+Mental Wellness,BP,Private Villa,9046,19,AC Quiet Room,Mind Healing Program,19
+Mental Wellness,Diabetes,Deluxe,9094,11,AC Quiet Room,Mind Healing Program,11
+Yoga,Back Pain,Deluxe,7478,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Detox,None,AC,6038,21,AC Wellness Room,Ayurvedic Detox Program,21
+Yoga,Arthritis,Private Villa,11864,15,Non-AC Nature Room,Yoga & Meditation Retreat,15
+Treatment,Diabetes,Non-AC,8412,8,Deluxe Healing Room,Panchakarma Therapy,8
+Yoga,Back Pain,Private Villa,11968,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Yoga,Back Pain,Deluxe,7848,7,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Treatment,Stress,AC,9521,15,Deluxe Healing Room,Panchakarma Therapy,15
+Treatment,Stress,AC,11834,11,Deluxe Healing Room,Panchakarma Therapy,11
+Mental Wellness,Arthritis,AC,9464,18,AC Quiet Room,Mind Healing Program,18
+Detox,Stress,Deluxe,5377,12,AC Wellness Room,Ayurvedic Detox Program,12
+Yoga,Back Pain,Deluxe,6787,5,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Treatment,Back Pain,Non-AC,3902,12,Deluxe Healing Room,Panchakarma Therapy,12
+Mental Wellness,None,AC,2974,9,AC Quiet Room,Mind Healing Program,9
+Relaxation,Diabetes,Non-AC,11908,16,Private Villa,Relaxation & Spa Package,16
+Relaxation,Arthritis,Deluxe,6043,19,Private Villa,Relaxation & Spa Package,19
+Yoga,Back Pain,Deluxe,6830,6,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Relaxation,Stress,Private Villa,8064,7,Private Villa,Relaxation & Spa Package,7
+Yoga,Back Pain,Deluxe,3176,9,Non-AC Nature Room,Yoga & Meditation Retreat,9
+Mental Wellness,None,Deluxe,2640,4,AC Quiet Room,Mind Healing Program,7
+Detox,None,AC,7212,14,AC Wellness Room,Ayurvedic Detox Program,14
+Yoga,Stress,AC,5491,18,Non-AC Nature Room,Yoga & Meditation Retreat,18
+Yoga,Diabetes,AC,5846,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Detox,Back Pain,Private Villa,9219,5,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,BP,Non-AC,11464,17,Deluxe Healing Room,Panchakarma Therapy,17
+Detox,BP,AC,9228,21,AC Wellness Room,Ayurvedic Detox Program,21
+Treatment,Back Pain,AC,8675,11,Deluxe Healing Room,Panchakarma Therapy,11
+Yoga,Diabetes,AC,6744,19,Non-AC Nature Room,Yoga & Meditation Retreat,19
+Detox,Stress,AC,9813,3,AC Wellness Room,Ayurvedic Detox Program,7
+Detox,Back Pain,Non-AC,11254,6,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,Arthritis,Deluxe,6240,21,Deluxe Healing Room,Panchakarma Therapy,21
+Relaxation,Back Pain,Deluxe,4695,16,Private Villa,Relaxation & Spa Package,16
+Detox,Back Pain,Deluxe,3774,7,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,None,Private Villa,11731,21,Deluxe Healing Room,Panchakarma Therapy,21
+Treatment,Arthritis,Non-AC,5085,11,Deluxe Healing Room,Panchakarma Therapy,11
+Treatment,Diabetes,Non-AC,2615,14,Deluxe Healing Room,Panchakarma Therapy,14
+Treatment,Stress,Deluxe,4851,18,Deluxe Healing Room,Panchakarma Therapy,18
+Detox,Arthritis,AC,10493,9,AC Wellness Room,Ayurvedic Detox Program,9
+Detox,Diabetes,Non-AC,2659,19,AC Wellness Room,Ayurvedic Detox Program,19
+Relaxation,Back Pain,Deluxe,5754,14,Private Villa,Relaxation & Spa Package,14
+Mental Wellness,Diabetes,Deluxe,9652,17,AC Quiet Room,Mind Healing Program,17
+Mental Wellness,Arthritis,Deluxe,2804,15,AC Quiet Room,Mind Healing Program,15
+Yoga,Diabetes,Private Villa,8990,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Relaxation,Back Pain,Deluxe,11439,14,Private Villa,Relaxation & Spa Package,14
+Detox,BP,Private Villa,9264,15,AC Wellness Room,Ayurvedic Detox Program,15
+Yoga,None,AC,8713,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Yoga,Back Pain,Non-AC,7533,18,Non-AC Nature Room,Yoga & Meditation Retreat,18
+Detox,None,AC,10395,9,AC Wellness Room,Ayurvedic Detox Program,9
+Mental Wellness,None,AC,8223,15,AC Quiet Room,Mind Healing Program,15
+Treatment,Stress,Non-AC,10800,4,Deluxe Healing Room,Panchakarma Therapy,7
+Yoga,Stress,AC,3093,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Detox,Arthritis,Non-AC,11789,14,AC Wellness Room,Ayurvedic Detox Program,14
+Treatment,Diabetes,Non-AC,9274,12,Deluxe Healing Room,Panchakarma Therapy,12
+Treatment,Stress,Non-AC,11428,17,Deluxe Healing Room,Panchakarma Therapy,17
+Relaxation,Stress,AC,3006,8,Private Villa,Relaxation & Spa Package,8
+Yoga,Back Pain,AC,7835,7,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,Arthritis,Non-AC,2798,10,AC Wellness Room,Ayurvedic Detox Program,10
+Yoga,Back Pain,Non-AC,8092,8,Non-AC Nature Room,Yoga & Meditation Retreat,8
+Detox,Back Pain,Non-AC,9490,21,AC Wellness Room,Ayurvedic Detox Program,21
+Mental Wellness,Back Pain,Non-AC,6971,8,AC Quiet Room,Mind Healing Program,8
+Treatment,None,Deluxe,7290,3,Deluxe Healing Room,Panchakarma Therapy,7
+Yoga,None,Non-AC,9406,10,Non-AC Nature Room,Yoga & Meditation Retreat,10
+Mental Wellness,Back Pain,AC,10286,4,AC Quiet Room,Mind Healing Program,7
+Yoga,BP,Non-AC,6086,14,Non-AC Nature Room,Yoga & Meditation Retreat,14
+Mental Wellness,Stress,Deluxe,10172,17,AC Quiet Room,Mind Healing Program,17
+Mental Wellness,Back Pain,AC,6113,12,AC Quiet Room,Mind Healing Program,12
+Relaxation,BP,Deluxe,9100,9,Private Villa,Relaxation & Spa Package,9
+Detox,Stress,Private Villa,4878,8,AC Wellness Room,Ayurvedic Detox Program,8
+Mental Wellness,Stress,AC,7738,19,AC Quiet Room,Mind Healing Program,19
+Treatment,Diabetes,Non-AC,8956,7,Deluxe Healing Room,Panchakarma Therapy,7
+Relaxation,Diabetes,Deluxe,3819,18,Private Villa,Relaxation & Spa Package,18
+Treatment,None,Deluxe,2986,3,Deluxe Healing Room,Panchakarma Therapy,7
+Yoga,None,AC,10702,4,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,Stress,Private Villa,2596,14,AC Wellness Room,Ayurvedic Detox Program,14
+Relaxation,Back Pain,Deluxe,9263,6,Private Villa,Relaxation & Spa Package,7
+Relaxation,Back Pain,AC,9853,7,Private Villa,Relaxation & Spa Package,7
+Detox,None,Deluxe,6194,3,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,BP,Deluxe,11285,8,Deluxe Healing Room,Panchakarma Therapy,8
+Detox,BP,Deluxe,11126,10,AC Wellness Room,Ayurvedic Detox Program,10
+Treatment,Stress,Deluxe,9681,18,Deluxe Healing Room,Panchakarma Therapy,18
+Detox,Arthritis,Non-AC,7143,4,AC Wellness Room,Ayurvedic Detox Program,7
+Detox,None,AC,3886,7,AC Wellness Room,Ayurvedic Detox Program,7
+Mental Wellness,Back Pain,Non-AC,3002,5,AC Quiet Room,Mind Healing Program,7
+Relaxation,BP,AC,3449,16,Private Villa,Relaxation & Spa Package,16
+Relaxation,Stress,Deluxe,7581,5,Private Villa,Relaxation & Spa Package,7
+Treatment,Diabetes,Deluxe,8527,3,Deluxe Healing Room,Panchakarma Therapy,7
+Relaxation,BP,Private Villa,11529,5,Private Villa,Relaxation & Spa Package,7
+Relaxation,Back Pain,Non-AC,10355,4,Private Villa,Relaxation & Spa Package,7
+Treatment,None,AC,6546,6,Deluxe Healing Room,Panchakarma Therapy,7
+Mental Wellness,Diabetes,Deluxe,11077,21,AC Quiet Room,Mind Healing Program,21
+Treatment,None,Non-AC,3682,11,Deluxe Healing Room,Panchakarma Therapy,11
+Detox,Back Pain,Deluxe,5421,12,AC Wellness Room,Ayurvedic Detox Program,12
+Yoga,Diabetes,Non-AC,9947,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Relaxation,None,AC,6818,4,Private Villa,Relaxation & Spa Package,7
+Yoga,Arthritis,AC,4526,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Relaxation,Diabetes,Private Villa,3841,10,Private Villa,Relaxation & Spa Package,10
+Treatment,None,Private Villa,9123,8,Deluxe Healing Room,Panchakarma Therapy,8
+Relaxation,Diabetes,Private Villa,6447,13,Private Villa,Relaxation & Spa Package,13
+Treatment,None,AC,5099,8,Deluxe Healing Room,Panchakarma Therapy,8
+Yoga,Back Pain,Private Villa,4360,20,Non-AC Nature Room,Yoga & Meditation Retreat,20
+Relaxation,Stress,AC,6445,9,Private Villa,Relaxation & Spa Package,9
+Yoga,Diabetes,Private Villa,11709,20,Non-AC Nature Room,Yoga & Meditation Retreat,20
+Relaxation,Arthritis,Non-AC,2773,13,Private Villa,Relaxation & Spa Package,13
+Mental Wellness,Back Pain,AC,10536,6,AC Quiet Room,Mind Healing Program,7
+Mental Wellness,Back Pain,Deluxe,5131,14,AC Quiet Room,Mind Healing Program,14
+Treatment,Back Pain,Non-AC,6051,18,Deluxe Healing Room,Panchakarma Therapy,18
+Relaxation,BP,Private Villa,10459,14,Private Villa,Relaxation & Spa Package,14
+Yoga,Arthritis,Deluxe,3561,5,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Relaxation,Diabetes,Non-AC,7064,10,Private Villa,Relaxation & Spa Package,10
+Treatment,Arthritis,AC,11251,8,Deluxe Healing Room,Panchakarma Therapy,8
+Relaxation,BP,Non-AC,8035,16,Private Villa,Relaxation & Spa Package,16
+Yoga,Diabetes,AC,11067,3,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,Back Pain,AC,6885,17,AC Wellness Room,Ayurvedic Detox Program,17
+Detox,Arthritis,Deluxe,7340,13,AC Wellness Room,Ayurvedic Detox Program,13
+Yoga,Arthritis,Non-AC,8246,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Treatment,None,Non-AC,11424,9,Deluxe Healing Room,Panchakarma Therapy,9
+Relaxation,Stress,Private Villa,4298,14,Private Villa,Relaxation & Spa Package,14
+Mental Wellness,Back Pain,Deluxe,11527,16,AC Quiet Room,Mind Healing Program,16
+Yoga,Stress,Private Villa,6214,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Detox,BP,Non-AC,7555,15,AC Wellness Room,Ayurvedic Detox Program,15
+Treatment,Arthritis,Non-AC,9747,10,Deluxe Healing Room,Panchakarma Therapy,10
+Treatment,Stress,Private Villa,10553,6,Deluxe Healing Room,Panchakarma Therapy,7
+Detox,Back Pain,AC,9817,8,AC Wellness Room,Ayurvedic Detox Program,8
+Relaxation,Diabetes,Private Villa,7975,4,Private Villa,Relaxation & Spa Package,7
+Yoga,BP,Non-AC,4776,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Yoga,BP,Non-AC,9783,10,Non-AC Nature Room,Yoga & Meditation Retreat,10
+Yoga,None,Non-AC,5099,10,Non-AC Nature Room,Yoga & Meditation Retreat,10
+Yoga,Stress,Non-AC,9883,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Detox,BP,AC,9272,4,AC Wellness Room,Ayurvedic Detox Program,7
+Mental Wellness,Back Pain,Non-AC,2639,3,AC Quiet Room,Mind Healing Program,7
+Detox,None,Private Villa,6905,8,AC Wellness Room,Ayurvedic Detox Program,8
+Yoga,None,AC,2969,7,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Relaxation,Stress,Deluxe,11135,5,Private Villa,Relaxation & Spa Package,7
+Relaxation,None,Deluxe,10518,19,Private Villa,Relaxation & Spa Package,19
+Relaxation,BP,Deluxe,8227,11,Private Villa,Relaxation & Spa Package,11
+Yoga,Back Pain,Non-AC,7055,5,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Mental Wellness,Stress,AC,4176,19,AC Quiet Room,Mind Healing Program,19
+Mental Wellness,Arthritis,Private Villa,9252,9,AC Quiet Room,Mind Healing Program,9
+Yoga,Diabetes,Non-AC,4819,19,Non-AC Nature Room,Yoga & Meditation Retreat,19
+Mental Wellness,None,Non-AC,10110,19,AC Quiet Room,Mind Healing Program,19
+Relaxation,Stress,Non-AC,7174,20,Private Villa,Relaxation & Spa Package,20
+Yoga,Stress,Deluxe,10005,11,Non-AC Nature Room,Yoga & Meditation Retreat,11
+Relaxation,Diabetes,Deluxe,5803,7,Private Villa,Relaxation & Spa Package,7
+Treatment,Arthritis,Deluxe,10660,21,Deluxe Healing Room,Panchakarma Therapy,21
+Treatment,Back Pain,Non-AC,10898,20,Deluxe Healing Room,Panchakarma Therapy,20
+Mental Wellness,Diabetes,Deluxe,3454,11,AC Quiet Room,Mind Healing Program,11
+Treatment,None,Non-AC,9025,15,Deluxe Healing Room,Panchakarma Therapy,15
+Yoga,BP,Private Villa,4901,6,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Relaxation,Arthritis,AC,5334,8,Private Villa,Relaxation & Spa Package,8
+Yoga,Back Pain,Non-AC,4406,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Detox,None,Deluxe,9506,14,AC Wellness Room,Ayurvedic Detox Program,14
+Detox,None,AC,7803,7,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,Stress,Private Villa,8788,17,Deluxe Healing Room,Panchakarma Therapy,17
+Treatment,Stress,Private Villa,6526,20,Deluxe Healing Room,Panchakarma Therapy,20
+Treatment,Back Pain,Deluxe,3315,11,Deluxe Healing Room,Panchakarma Therapy,11
+Mental Wellness,None,Private Villa,11216,8,AC Quiet Room,Mind Healing Program,8
+Relaxation,Stress,Deluxe,10894,21,Private Villa,Relaxation & Spa Package,21
+Yoga,Arthritis,Deluxe,11397,9,Non-AC Nature Room,Yoga & Meditation Retreat,9
+Relaxation,Diabetes,AC,7622,21,Private Villa,Relaxation & Spa Package,21
+Treatment,Back Pain,AC,8331,17,Deluxe Healing Room,Panchakarma Therapy,17
+Yoga,BP,Non-AC,5249,14,Non-AC Nature Room,Yoga & Meditation Retreat,14
+Treatment,Arthritis,Non-AC,6126,8,Deluxe Healing Room,Panchakarma Therapy,8
+Treatment,Back Pain,Deluxe,6912,15,Deluxe Healing Room,Panchakarma Therapy,15
+Treatment,Arthritis,Non-AC,10479,6,Deluxe Healing Room,Panchakarma Therapy,7
+Treatment,Back Pain,AC,6348,6,Deluxe Healing Room,Panchakarma Therapy,7
+Treatment,Back Pain,AC,8767,16,Deluxe Healing Room,Panchakarma Therapy,16
+Treatment,Stress,Private Villa,9316,13,Deluxe Healing Room,Panchakarma Therapy,13
+Yoga,Diabetes,AC,7964,15,Non-AC Nature Room,Yoga & Meditation Retreat,15
+Relaxation,Stress,Private Villa,10911,5,Private Villa,Relaxation & Spa Package,7
+Relaxation,None,AC,5977,11,Private Villa,Relaxation & Spa Package,11
+Relaxation,Arthritis,Private Villa,8212,10,Private Villa,Relaxation & Spa Package,10
+Relaxation,Arthritis,AC,11011,9,Private Villa,Relaxation & Spa Package,9
+Yoga,BP,Private Villa,3259,4,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,Diabetes,Non-AC,4999,11,AC Wellness Room,Ayurvedic Detox Program,11
+Yoga,None,AC,7301,3,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Treatment,Stress,Deluxe,4858,19,Deluxe Healing Room,Panchakarma Therapy,19
+Relaxation,Back Pain,AC,9059,7,Private Villa,Relaxation & Spa Package,7
+Detox,Stress,Deluxe,9115,15,AC Wellness Room,Ayurvedic Detox Program,15
+Relaxation,Stress,Non-AC,5056,14,Private Villa,Relaxation & Spa Package,14
+Relaxation,BP,AC,3744,6,Private Villa,Relaxation & Spa Package,7
+Yoga,Back Pain,AC,10591,10,Non-AC Nature Room,Yoga & Meditation Retreat,10
+Relaxation,BP,AC,4766,15,Private Villa,Relaxation & Spa Package,15
+Relaxation,Back Pain,AC,8851,6,Private Villa,Relaxation & Spa Package,7
+Yoga,Back Pain,Private Villa,2595,9,Non-AC Nature Room,Yoga & Meditation Retreat,9
+Mental Wellness,BP,AC,3445,11,AC Quiet Room,Mind Healing Program,11
+Relaxation,None,Deluxe,10006,19,Private Villa,Relaxation & Spa Package,19
+Treatment,Diabetes,Private Villa,6313,21,Deluxe Healing Room,Panchakarma Therapy,21
+Treatment,Arthritis,Deluxe,11373,8,Deluxe Healing Room,Panchakarma Therapy,8
+Yoga,Arthritis,Private Villa,5827,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Yoga,Arthritis,Private Villa,4412,15,Non-AC Nature Room,Yoga & Meditation Retreat,15
+Relaxation,Back Pain,AC,10026,3,Private Villa,Relaxation & Spa Package,7
+Yoga,Arthritis,Non-AC,6761,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Relaxation,Arthritis,Non-AC,5037,18,Private Villa,Relaxation & Spa Package,18
+Relaxation,None,AC,7309,18,Private Villa,Relaxation & Spa Package,18
+Mental Wellness,None,Private Villa,8652,8,AC Quiet Room,Mind Healing Program,8
+Treatment,Back Pain,Non-AC,9404,9,Deluxe Healing Room,Panchakarma Therapy,9
+Yoga,None,Non-AC,8697,20,Non-AC Nature Room,Yoga & Meditation Retreat,20
+Detox,Stress,Non-AC,7797,5,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,Stress,AC,2610,12,Deluxe Healing Room,Panchakarma Therapy,12
+Yoga,Back Pain,Private Villa,6565,6,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,BP,AC,3660,15,AC Wellness Room,Ayurvedic Detox Program,15
+Relaxation,Diabetes,Non-AC,11993,10,Private Villa,Relaxation & Spa Package,10
+Treatment,Diabetes,Non-AC,4035,21,Deluxe Healing Room,Panchakarma Therapy,21
+Yoga,Stress,Deluxe,7578,20,Non-AC Nature Room,Yoga & Meditation Retreat,20
+Detox,Arthritis,AC,9066,21,AC Wellness Room,Ayurvedic Detox Program,21
+Detox,Arthritis,Deluxe,2865,3,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,BP,Deluxe,5598,18,Deluxe Healing Room,Panchakarma Therapy,18
+Detox,Arthritis,Non-AC,5268,5,AC Wellness Room,Ayurvedic Detox Program,7
+Mental Wellness,Stress,Private Villa,5358,12,AC Quiet Room,Mind Healing Program,12
+Yoga,Arthritis,Deluxe,9873,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Treatment,Arthritis,AC,8091,18,Deluxe Healing Room,Panchakarma Therapy,18
+Yoga,Arthritis,Deluxe,3342,11,Non-AC Nature Room,Yoga & Meditation Retreat,11
+Detox,Stress,Non-AC,7551,9,AC Wellness Room,Ayurvedic Detox Program,9
+Mental Wellness,Stress,Private Villa,10446,4,AC Quiet Room,Mind Healing Program,7
+Yoga,Diabetes,Private Villa,4001,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Yoga,BP,AC,3613,19,Non-AC Nature Room,Yoga & Meditation Retreat,19
+Mental Wellness,BP,AC,2558,20,AC Quiet Room,Mind Healing Program,20
+Detox,Stress,AC,8427,19,AC Wellness Room,Ayurvedic Detox Program,19
+Treatment,None,Private Villa,8476,21,Deluxe Healing Room,Panchakarma Therapy,21
+Yoga,Back Pain,Private Villa,11346,14,Non-AC Nature Room,Yoga & Meditation Retreat,14
+Detox,Diabetes,AC,10598,8,AC Wellness Room,Ayurvedic Detox Program,8
+Mental Wellness,BP,AC,3014,8,AC Quiet Room,Mind Healing Program,8
+Detox,None,Deluxe,10471,11,AC Wellness Room,Ayurvedic Detox Program,11
+Mental Wellness,Stress,Deluxe,7499,17,AC Quiet Room,Mind Healing Program,17
+Detox,Back Pain,AC,2808,15,AC Wellness Room,Ayurvedic Detox Program,15
+Relaxation,Back Pain,Non-AC,6260,5,Private Villa,Relaxation & Spa Package,7
+Yoga,None,Non-AC,4282,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Relaxation,BP,Deluxe,11900,8,Private Villa,Relaxation & Spa Package,8
+Mental Wellness,Back Pain,AC,8379,20,AC Quiet Room,Mind Healing Program,20
+Mental Wellness,Stress,Deluxe,2736,12,AC Quiet Room,Mind Healing Program,12
+Mental Wellness,Back Pain,Deluxe,11211,7,AC Quiet Room,Mind Healing Program,7
+Relaxation,BP,Private Villa,5721,18,Private Villa,Relaxation & Spa Package,18
+Mental Wellness,Arthritis,Non-AC,11206,15,AC Quiet Room,Mind Healing Program,15
+Mental Wellness,BP,Deluxe,5369,5,AC Quiet Room,Mind Healing Program,7
+Mental Wellness,Back Pain,Non-AC,5420,15,AC Quiet Room,Mind Healing Program,15
+Mental Wellness,Stress,Deluxe,3576,19,AC Quiet Room,Mind Healing Program,19
+Yoga,Back Pain,AC,5461,6,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,BP,Deluxe,9399,4,AC Wellness Room,Ayurvedic Detox Program,7
+Mental Wellness,Stress,Non-AC,5694,8,AC Quiet Room,Mind Healing Program,8
+Mental Wellness,None,Deluxe,9825,19,AC Quiet Room,Mind Healing Program,19
+Detox,BP,Non-AC,6048,12,AC Wellness Room,Ayurvedic Detox Program,12
+Relaxation,Back Pain,AC,3773,5,Private Villa,Relaxation & Spa Package,7
+Treatment,Back Pain,Deluxe,7649,20,Deluxe Healing Room,Panchakarma Therapy,20
+Detox,BP,AC,11477,8,AC Wellness Room,Ayurvedic Detox Program,8
+Treatment,None,Non-AC,6688,21,Deluxe Healing Room,Panchakarma Therapy,21
+Mental Wellness,Arthritis,AC,6567,9,AC Quiet Room,Mind Healing Program,9
+Yoga,Back Pain,AC,9845,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Mental Wellness,Diabetes,Deluxe,11839,16,AC Quiet Room,Mind Healing Program,16
+Yoga,Stress,Non-AC,8607,19,Non-AC Nature Room,Yoga & Meditation Retreat,19
+Mental Wellness,Arthritis,Non-AC,9118,4,AC Quiet Room,Mind Healing Program,7
+Detox,BP,Deluxe,3172,9,AC Wellness Room,Ayurvedic Detox Program,9
+Treatment,Stress,Private Villa,3109,19,Deluxe Healing Room,Panchakarma Therapy,19
+Detox,Stress,Private Villa,5198,9,AC Wellness Room,Ayurvedic Detox Program,9
+Treatment,BP,Private Villa,9767,19,Deluxe Healing Room,Panchakarma Therapy,19
+Yoga,Back Pain,Private Villa,7860,3,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Yoga,Stress,AC,2923,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Yoga,Back Pain,Non-AC,7786,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Relaxation,Arthritis,AC,10806,5,Private Villa,Relaxation & Spa Package,7
+Mental Wellness,Back Pain,Private Villa,7932,16,AC Quiet Room,Mind Healing Program,16
+Mental Wellness,Diabetes,AC,8224,20,AC Quiet Room,Mind Healing Program,20
+Treatment,Diabetes,Non-AC,6720,13,Deluxe Healing Room,Panchakarma Therapy,13
+Mental Wellness,Diabetes,Deluxe,11063,3,AC Quiet Room,Mind Healing Program,7
+Mental Wellness,Back Pain,Private Villa,10062,13,AC Quiet Room,Mind Healing Program,13
+Relaxation,None,Deluxe,7057,14,Private Villa,Relaxation & Spa Package,14
+Yoga,Diabetes,Non-AC,8538,3,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Mental Wellness,BP,Non-AC,9506,3,AC Quiet Room,Mind Healing Program,7
+Relaxation,Back Pain,Private Villa,6959,13,Private Villa,Relaxation & Spa Package,13
+Treatment,BP,Deluxe,6319,3,Deluxe Healing Room,Panchakarma Therapy,7
+Relaxation,None,Private Villa,9436,7,Private Villa,Relaxation & Spa Package,7
+Treatment,Arthritis,Private Villa,3855,5,Deluxe Healing Room,Panchakarma Therapy,7
+Detox,Back Pain,Non-AC,3461,15,AC Wellness Room,Ayurvedic Detox Program,15
+Yoga,Stress,AC,2912,11,Non-AC Nature Room,Yoga & Meditation Retreat,11
+Relaxation,Stress,Private Villa,8308,8,Private Villa,Relaxation & Spa Package,8
+Yoga,Back Pain,Private Villa,7629,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Mental Wellness,Stress,Private Villa,6436,16,AC Quiet Room,Mind Healing Program,16
+Yoga,Stress,Private Villa,6715,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Mental Wellness,None,Non-AC,6621,17,AC Quiet Room,Mind Healing Program,17
+Detox,Back Pain,AC,11292,6,AC Wellness Room,Ayurvedic Detox Program,7
+Yoga,Back Pain,Non-AC,8049,11,Non-AC Nature Room,Yoga & Meditation Retreat,11
+Relaxation,Diabetes,AC,11171,20,Private Villa,Relaxation & Spa Package,20
+Detox,BP,Non-AC,4728,16,AC Wellness Room,Ayurvedic Detox Program,16
+Detox,BP,Deluxe,5441,5,AC Wellness Room,Ayurvedic Detox Program,7
+Detox,None,Deluxe,2632,16,AC Wellness Room,Ayurvedic Detox Program,16
+Treatment,None,Non-AC,8663,3,Deluxe Healing Room,Panchakarma Therapy,7
+Detox,None,AC,9603,18,AC Wellness Room,Ayurvedic Detox Program,18
+Detox,Diabetes,Non-AC,7633,12,AC Wellness Room,Ayurvedic Detox Program,12
+Treatment,Stress,AC,6181,6,Deluxe Healing Room,Panchakarma Therapy,7
+Mental Wellness,BP,AC,5538,5,AC Quiet Room,Mind Healing Program,7
+Yoga,Arthritis,Deluxe,11987,14,Non-AC Nature Room,Yoga & Meditation Retreat,14
+Yoga,Arthritis,AC,8996,7,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Relaxation,None,AC,2595,11,Private Villa,Relaxation & Spa Package,11
+Treatment,Arthritis,AC,4687,6,Deluxe Healing Room,Panchakarma Therapy,7
+Treatment,Diabetes,AC,7200,14,Deluxe Healing Room,Panchakarma Therapy,14
+Yoga,Diabetes,Private Villa,6884,6,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,Diabetes,Private Villa,2614,10,AC Wellness Room,Ayurvedic Detox Program,10
+Detox,Back Pain,Deluxe,3730,15,AC Wellness Room,Ayurvedic Detox Program,15
+Mental Wellness,Diabetes,Non-AC,7010,6,AC Quiet Room,Mind Healing Program,7
+Yoga,Stress,Private Villa,10800,9,Non-AC Nature Room,Yoga & Meditation Retreat,9
+Mental Wellness,Stress,Private Villa,7965,20,AC Quiet Room,Mind Healing Program,20
+Yoga,Stress,Deluxe,5454,11,Non-AC Nature Room,Yoga & Meditation Retreat,11
+Mental Wellness,BP,Private Villa,6620,12,AC Quiet Room,Mind Healing Program,12
+Mental Wellness,None,Non-AC,9080,12,AC Quiet Room,Mind Healing Program,12
+Mental Wellness,Back Pain,Private Villa,9595,4,AC Quiet Room,Mind Healing Program,7
+Detox,Stress,Private Villa,4335,16,AC Wellness Room,Ayurvedic Detox Program,16
+Treatment,None,Private Villa,6412,19,Deluxe Healing Room,Panchakarma Therapy,19
+Treatment,BP,Deluxe,3771,9,Deluxe Healing Room,Panchakarma Therapy,9
+Relaxation,Stress,AC,11232,15,Private Villa,Relaxation & Spa Package,15
+Treatment,Back Pain,AC,8376,20,Deluxe Healing Room,Panchakarma Therapy,20
+Relaxation,Stress,AC,4850,7,Private Villa,Relaxation & Spa Package,7
+Mental Wellness,Stress,Deluxe,10044,21,AC Quiet Room,Mind Healing Program,21
+Detox,Stress,Private Villa,6931,14,AC Wellness Room,Ayurvedic Detox Program,14
+Detox,Diabetes,AC,6888,12,AC Wellness Room,Ayurvedic Detox Program,12
+Detox,None,Deluxe,5059,17,AC Wellness Room,Ayurvedic Detox Program,17
+Relaxation,BP,AC,11540,12,Private Villa,Relaxation & Spa Package,12
+Treatment,Arthritis,AC,9734,12,Deluxe Healing Room,Panchakarma Therapy,12
+Detox,Stress,Deluxe,10638,11,AC Wellness Room,Ayurvedic Detox Program,11
+Relaxation,BP,Non-AC,10312,6,Private Villa,Relaxation & Spa Package,7
+Relaxation,BP,Non-AC,9161,9,Private Villa,Relaxation & Spa Package,9
+Mental Wellness,Stress,AC,3826,21,AC Quiet Room,Mind Healing Program,21
+Mental Wellness,Diabetes,Deluxe,4725,16,AC Quiet Room,Mind Healing Program,16
+Detox,Stress,AC,9139,15,AC Wellness Room,Ayurvedic Detox Program,15
+Mental Wellness,None,AC,8639,11,AC Quiet Room,Mind Healing Program,11
+Relaxation,Diabetes,Private Villa,7298,9,Private Villa,Relaxation & Spa Package,9
+Treatment,Arthritis,Deluxe,9674,13,Deluxe Healing Room,Panchakarma Therapy,13
+Mental Wellness,Arthritis,Deluxe,6160,19,AC Quiet Room,Mind Healing Program,19
+Treatment,Diabetes,Deluxe,5569,11,Deluxe Healing Room,Panchakarma Therapy,11
+Treatment,Stress,Private Villa,10935,7,Deluxe Healing Room,Panchakarma Therapy,7
+Detox,Stress,Non-AC,4403,6,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,Stress,AC,5489,12,Deluxe Healing Room,Panchakarma Therapy,12
+Yoga,Diabetes,Private Villa,9379,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Yoga,BP,Non-AC,5615,5,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Yoga,Arthritis,Non-AC,4468,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Relaxation,Stress,Private Villa,7091,4,Private Villa,Relaxation & Spa Package,7
+Yoga,Back Pain,Non-AC,7993,4,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Treatment,None,Non-AC,5926,19,Deluxe Healing Room,Panchakarma Therapy,19
+Relaxation,Arthritis,Deluxe,6118,3,Private Villa,Relaxation & Spa Package,7
+Treatment,Arthritis,Deluxe,8321,16,Deluxe Healing Room,Panchakarma Therapy,16
+Relaxation,BP,Private Villa,4441,13,Private Villa,Relaxation & Spa Package,13
+Relaxation,Back Pain,Non-AC,6773,9,Private Villa,Relaxation & Spa Package,9
+Mental Wellness,Diabetes,Non-AC,4731,3,AC Quiet Room,Mind Healing Program,7
+Relaxation,Back Pain,Deluxe,8509,16,Private Villa,Relaxation & Spa Package,16
+Yoga,BP,Non-AC,4434,20,Non-AC Nature Room,Yoga & Meditation Retreat,20
+Treatment,Back Pain,AC,6675,9,Deluxe Healing Room,Panchakarma Therapy,9
+Treatment,Arthritis,Non-AC,11643,21,Deluxe Healing Room,Panchakarma Therapy,21
+Treatment,Stress,Deluxe,3308,12,Deluxe Healing Room,Panchakarma Therapy,12
+Detox,Diabetes,Private Villa,11276,13,AC Wellness Room,Ayurvedic Detox Program,13
+Yoga,Diabetes,Private Villa,3216,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Detox,Diabetes,Deluxe,11697,16,AC Wellness Room,Ayurvedic Detox Program,16
+Relaxation,BP,Private Villa,5398,14,Private Villa,Relaxation & Spa Package,14
+Mental Wellness,Stress,Private Villa,3842,17,AC Quiet Room,Mind Healing Program,17
+Mental Wellness,None,Deluxe,8304,21,AC Quiet Room,Mind Healing Program,21
+Detox,Back Pain,AC,10722,8,AC Wellness Room,Ayurvedic Detox Program,8
+Relaxation,None,Non-AC,8481,17,Private Villa,Relaxation & Spa Package,17
+Detox,Stress,Non-AC,7669,6,AC Wellness Room,Ayurvedic Detox Program,7
+Mental Wellness,Stress,Deluxe,8093,15,AC Quiet Room,Mind Healing Program,15
+Treatment,Diabetes,Non-AC,6017,15,Deluxe Healing Room,Panchakarma Therapy,15
+Yoga,None,Deluxe,10298,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Detox,Arthritis,Deluxe,11149,11,AC Wellness Room,Ayurvedic Detox Program,11
+Detox,Diabetes,Deluxe,4768,9,AC Wellness Room,Ayurvedic Detox Program,9
+Treatment,Diabetes,Deluxe,7044,15,Deluxe Healing Room,Panchakarma Therapy,15
+Detox,Back Pain,Non-AC,11523,13,AC Wellness Room,Ayurvedic Detox Program,13
+Treatment,Back Pain,Deluxe,7129,14,Deluxe Healing Room,Panchakarma Therapy,14
+Relaxation,Back Pain,AC,5816,12,Private Villa,Relaxation & Spa Package,12
+Mental Wellness,Back Pain,Private Villa,8825,11,AC Quiet Room,Mind Healing Program,11
+Yoga,Arthritis,Non-AC,10979,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Detox,Diabetes,Private Villa,9587,9,AC Wellness Room,Ayurvedic Detox Program,9
+Yoga,BP,Private Villa,9409,6,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Yoga,Arthritis,Non-AC,5124,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Treatment,Stress,AC,4564,20,Deluxe Healing Room,Panchakarma Therapy,20
+Yoga,Stress,Non-AC,6053,11,Non-AC Nature Room,Yoga & Meditation Retreat,11
+Treatment,None,AC,8194,6,Deluxe Healing Room,Panchakarma Therapy,7
+Relaxation,Diabetes,AC,3710,3,Private Villa,Relaxation & Spa Package,7
+Treatment,None,Private Villa,6141,14,Deluxe Healing Room,Panchakarma Therapy,14
+Relaxation,Stress,AC,6389,19,Private Villa,Relaxation & Spa Package,19
+Mental Wellness,Stress,Non-AC,8368,13,AC Quiet Room,Mind Healing Program,13
+Mental Wellness,None,Non-AC,8130,8,AC Quiet Room,Mind Healing Program,8
+Relaxation,None,Non-AC,5466,17,Private Villa,Relaxation & Spa Package,17
+Mental Wellness,Arthritis,Non-AC,11143,20,AC Quiet Room,Mind Healing Program,20
+Yoga,Arthritis,Private Villa,3318,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Detox,None,AC,4241,8,AC Wellness Room,Ayurvedic Detox Program,8
+Yoga,Diabetes,Deluxe,8737,11,Non-AC Nature Room,Yoga & Meditation Retreat,11
+Treatment,Diabetes,Non-AC,9881,6,Deluxe Healing Room,Panchakarma Therapy,7
+Treatment,BP,AC,6789,5,Deluxe Healing Room,Panchakarma Therapy,7
+Mental Wellness,BP,Non-AC,11159,3,AC Quiet Room,Mind Healing Program,7
+Relaxation,BP,AC,5116,6,Private Villa,Relaxation & Spa Package,7
+Relaxation,Arthritis,Private Villa,10940,8,Private Villa,Relaxation & Spa Package,8
+Treatment,Stress,Private Villa,7631,8,Deluxe Healing Room,Panchakarma Therapy,8
+Treatment,BP,Deluxe,11676,13,Deluxe Healing Room,Panchakarma Therapy,13
+Treatment,BP,Non-AC,11401,14,Deluxe Healing Room,Panchakarma Therapy,14
+Mental Wellness,Back Pain,AC,6282,10,AC Quiet Room,Mind Healing Program,10
+Relaxation,Stress,Deluxe,8946,11,Private Villa,Relaxation & Spa Package,11
+Yoga,None,Private Villa,2764,15,Non-AC Nature Room,Yoga & Meditation Retreat,15
+Detox,Stress,Private Villa,8677,20,AC Wellness Room,Ayurvedic Detox Program,20
+Mental Wellness,Stress,Private Villa,3178,16,AC Quiet Room,Mind Healing Program,16
+Treatment,Back Pain,Non-AC,9992,7,Deluxe Healing Room,Panchakarma Therapy,7
+Treatment,None,AC,2757,16,Deluxe Healing Room,Panchakarma Therapy,16
+Mental Wellness,Stress,AC,3417,14,AC Quiet Room,Mind Healing Program,14
+Treatment,Stress,Non-AC,2703,14,Deluxe Healing Room,Panchakarma Therapy,14
+Mental Wellness,BP,Deluxe,8900,14,AC Quiet Room,Mind Healing Program,14
+Yoga,Stress,Non-AC,10446,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Treatment,Back Pain,Deluxe,3959,4,Deluxe Healing Room,Panchakarma Therapy,7
+Detox,Back Pain,Non-AC,2524,10,AC Wellness Room,Ayurvedic Detox Program,10
+Treatment,None,AC,8527,16,Deluxe Healing Room,Panchakarma Therapy,16
+Treatment,None,Non-AC,3151,21,Deluxe Healing Room,Panchakarma Therapy,21
+Detox,Back Pain,AC,2742,5,AC Wellness Room,Ayurvedic Detox Program,7
+Relaxation,Back Pain,Non-AC,2647,14,Private Villa,Relaxation & Spa Package,14
+Yoga,Diabetes,AC,10255,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Yoga,BP,Deluxe,3364,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Yoga,Diabetes,Deluxe,4953,3,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Relaxation,BP,Private Villa,5279,19,Private Villa,Relaxation & Spa Package,19
+Detox,BP,AC,8402,12,AC Wellness Room,Ayurvedic Detox Program,12
+Treatment,None,Deluxe,10354,4,Deluxe Healing Room,Panchakarma Therapy,7
+Mental Wellness,Stress,Private Villa,11148,15,AC Quiet Room,Mind Healing Program,15
+Detox,Arthritis,Private Villa,8944,5,AC Wellness Room,Ayurvedic Detox Program,7
+Relaxation,Back Pain,Private Villa,10179,18,Private Villa,Relaxation & Spa Package,18
+Detox,BP,Non-AC,10603,18,AC Wellness Room,Ayurvedic Detox Program,18
+Treatment,Stress,Deluxe,8085,17,Deluxe Healing Room,Panchakarma Therapy,17
+Mental Wellness,BP,AC,5575,17,AC Quiet Room,Mind Healing Program,17
+Detox,None,AC,2752,9,AC Wellness Room,Ayurvedic Detox Program,9
+Yoga,Back Pain,AC,11311,19,Non-AC Nature Room,Yoga & Meditation Retreat,19
+Treatment,Arthritis,Deluxe,6527,20,Deluxe Healing Room,Panchakarma Therapy,20
+Mental Wellness,Stress,Non-AC,11882,9,AC Quiet Room,Mind Healing Program,9
+Treatment,BP,AC,11177,3,Deluxe Healing Room,Panchakarma Therapy,7
+Treatment,BP,Private Villa,6709,10,Deluxe Healing Room,Panchakarma Therapy,10
+Yoga,None,Non-AC,9292,20,Non-AC Nature Room,Yoga & Meditation Retreat,20
+Treatment,Diabetes,Private Villa,5259,8,Deluxe Healing Room,Panchakarma Therapy,8
+Mental Wellness,Stress,AC,5620,11,AC Quiet Room,Mind Healing Program,11
+Yoga,Stress,Non-AC,6862,4,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Yoga,BP,Deluxe,8989,21,Non-AC Nature Room,Yoga & Meditation Retreat,21
+Treatment,Arthritis,Private Villa,10461,13,Deluxe Healing Room,Panchakarma Therapy,13
+Detox,BP,Private Villa,9922,20,AC Wellness Room,Ayurvedic Detox Program,20
+Treatment,Back Pain,Non-AC,7262,14,Deluxe Healing Room,Panchakarma Therapy,14
+Relaxation,Diabetes,Non-AC,11883,11,Private Villa,Relaxation & Spa Package,11
+Detox,None,Non-AC,10506,20,AC Wellness Room,Ayurvedic Detox Program,20
+Yoga,Arthritis,AC,10071,18,Non-AC Nature Room,Yoga & Meditation Retreat,18
+Mental Wellness,Arthritis,Private Villa,7891,11,AC Quiet Room,Mind Healing Program,11
+Treatment,Back Pain,AC,6885,7,Deluxe Healing Room,Panchakarma Therapy,7
+Mental Wellness,Arthritis,Non-AC,7974,15,AC Quiet Room,Mind Healing Program,15
+Yoga,Diabetes,Private Villa,5065,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Treatment,Back Pain,Non-AC,5127,13,Deluxe Healing Room,Panchakarma Therapy,13
+Detox,Arthritis,Private Villa,8467,11,AC Wellness Room,Ayurvedic Detox Program,11
+Mental Wellness,Diabetes,Non-AC,11393,16,AC Quiet Room,Mind Healing Program,16
+Yoga,BP,Non-AC,7475,5,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Treatment,Diabetes,Non-AC,10771,11,Deluxe Healing Room,Panchakarma Therapy,11
+Detox,Diabetes,AC,5176,11,AC Wellness Room,Ayurvedic Detox Program,11
+Mental Wellness,None,Private Villa,10737,9,AC Quiet Room,Mind Healing Program,9
+Treatment,Diabetes,AC,5753,14,Deluxe Healing Room,Panchakarma Therapy,14
+Detox,Stress,AC,9923,19,AC Wellness Room,Ayurvedic Detox Program,19
+Relaxation,Back Pain,Private Villa,8190,21,Private Villa,Relaxation & Spa Package,21
+Detox,None,AC,4072,15,AC Wellness Room,Ayurvedic Detox Program,15
+Yoga,Back Pain,Private Villa,11034,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Yoga,BP,Deluxe,8491,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Mental Wellness,Back Pain,Private Villa,7546,16,AC Quiet Room,Mind Healing Program,16
+Yoga,Diabetes,Private Villa,10953,5,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Mental Wellness,BP,Deluxe,11692,6,AC Quiet Room,Mind Healing Program,7
+Yoga,Stress,Private Villa,10543,18,Non-AC Nature Room,Yoga & Meditation Retreat,18
+Yoga,Arthritis,Private Villa,3501,8,Non-AC Nature Room,Yoga & Meditation Retreat,8
+Detox,BP,Deluxe,6614,17,AC Wellness Room,Ayurvedic Detox Program,17
+Mental Wellness,Arthritis,Private Villa,8785,12,AC Quiet Room,Mind Healing Program,12
+Relaxation,Back Pain,Private Villa,2829,6,Private Villa,Relaxation & Spa Package,7
+Yoga,BP,Deluxe,6797,8,Non-AC Nature Room,Yoga & Meditation Retreat,8
+Yoga,Arthritis,Non-AC,7394,9,Non-AC Nature Room,Yoga & Meditation Retreat,9
+Yoga,Stress,Private Villa,9637,14,Non-AC Nature Room,Yoga & Meditation Retreat,14
+Mental Wellness,BP,AC,4847,21,AC Quiet Room,Mind Healing Program,21
+Mental Wellness,Back Pain,AC,5291,11,AC Quiet Room,Mind Healing Program,11
+Mental Wellness,Stress,Deluxe,10805,14,AC Quiet Room,Mind Healing Program,14
+Mental Wellness,None,Non-AC,9856,12,AC Quiet Room,Mind Healing Program,12
+Treatment,Arthritis,Private Villa,2656,13,Deluxe Healing Room,Panchakarma Therapy,13
+Mental Wellness,Diabetes,Deluxe,3472,13,AC Quiet Room,Mind Healing Program,13
+Yoga,BP,Private Villa,10480,14,Non-AC Nature Room,Yoga & Meditation Retreat,14
+Mental Wellness,Back Pain,Deluxe,8631,19,AC Quiet Room,Mind Healing Program,19
+Treatment,Diabetes,Deluxe,11043,17,Deluxe Healing Room,Panchakarma Therapy,17
+Mental Wellness,Diabetes,Deluxe,8544,19,AC Quiet Room,Mind Healing Program,19
+Detox,Back Pain,Deluxe,10504,16,AC Wellness Room,Ayurvedic Detox Program,16
+Yoga,Stress,Non-AC,7221,4,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Mental Wellness,Back Pain,Deluxe,2761,13,AC Quiet Room,Mind Healing Program,13
+Treatment,Stress,AC,7467,21,Deluxe Healing Room,Panchakarma Therapy,21
+Treatment,Diabetes,Non-AC,4354,14,Deluxe Healing Room,Panchakarma Therapy,14
+Yoga,BP,Private Villa,2734,17,Non-AC Nature Room,Yoga & Meditation Retreat,17
+Relaxation,BP,Deluxe,10905,15,Private Villa,Relaxation & Spa Package,15
+Treatment,Diabetes,Non-AC,4416,6,Deluxe Healing Room,Panchakarma Therapy,7
+Mental Wellness,BP,Non-AC,7487,20,AC Quiet Room,Mind Healing Program,20
+Treatment,Arthritis,Non-AC,5791,21,Deluxe Healing Room,Panchakarma Therapy,21
+Yoga,Back Pain,Deluxe,11205,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Treatment,Diabetes,Private Villa,8738,9,Deluxe Healing Room,Panchakarma Therapy,9
+Treatment,BP,Deluxe,9846,18,Deluxe Healing Room,Panchakarma Therapy,18
+Yoga,Arthritis,Deluxe,10869,9,Non-AC Nature Room,Yoga & Meditation Retreat,9
+Relaxation,None,Non-AC,4059,12,Private Villa,Relaxation & Spa Package,12
+Yoga,Stress,Deluxe,5158,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Yoga,BP,AC,6973,7,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,Diabetes,AC,11139,8,AC Wellness Room,Ayurvedic Detox Program,8
+Mental Wellness,Diabetes,Non-AC,10175,16,AC Quiet Room,Mind Healing Program,16
+Detox,Diabetes,Deluxe,11232,7,AC Wellness Room,Ayurvedic Detox Program,7
+Relaxation,BP,Non-AC,6916,7,Private Villa,Relaxation & Spa Package,7
+Treatment,BP,Non-AC,9002,12,Deluxe Healing Room,Panchakarma Therapy,12
+Yoga,Diabetes,Deluxe,3549,7,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Detox,None,AC,7054,7,AC Wellness Room,Ayurvedic Detox Program,7
+Mental Wellness,Stress,AC,3426,9,AC Quiet Room,Mind Healing Program,9
+Yoga,Stress,AC,10107,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Treatment,Back Pain,AC,3401,7,Deluxe Healing Room,Panchakarma Therapy,7
+Detox,Arthritis,Private Villa,10233,10,AC Wellness Room,Ayurvedic Detox Program,10
+Yoga,None,Private Villa,7681,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Treatment,Stress,AC,10514,16,Deluxe Healing Room,Panchakarma Therapy,16
+Detox,Stress,Non-AC,7207,21,AC Wellness Room,Ayurvedic Detox Program,21
+Treatment,Arthritis,Deluxe,4506,20,Deluxe Healing Room,Panchakarma Therapy,20
+Yoga,Arthritis,Non-AC,11281,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Detox,BP,Non-AC,5600,15,AC Wellness Room,Ayurvedic Detox Program,15
+Mental Wellness,Stress,Private Villa,6435,14,AC Quiet Room,Mind Healing Program,14
+Relaxation,Diabetes,AC,2597,18,Private Villa,Relaxation & Spa Package,18
+Detox,Back Pain,Private Villa,3555,5,AC Wellness Room,Ayurvedic Detox Program,7
+Treatment,Diabetes,Private Villa,6692,19,Deluxe Healing Room,Panchakarma Therapy,19
+Relaxation,Diabetes,Deluxe,3701,13,Private Villa,Relaxation & Spa Package,13
+Yoga,Arthritis,Private Villa,4484,10,Non-AC Nature Room,Yoga & Meditation Retreat,10
+Yoga,Stress,Private Villa,10142,12,Non-AC Nature Room,Yoga & Meditation Retreat,12
+Mental Wellness,Diabetes,Deluxe,9586,20,AC Quiet Room,Mind Healing Program,20
+Relaxation,Diabetes,Private Villa,2727,19,Private Villa,Relaxation & Spa Package,19
+Yoga,None,AC,7317,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Relaxation,None,AC,10513,13,Private Villa,Relaxation & Spa Package,13
+Mental Wellness,None,Deluxe,10476,19,AC Quiet Room,Mind Healing Program,19
+Relaxation,None,Non-AC,7713,17,Private Villa,Relaxation & Spa Package,17
+Mental Wellness,Stress,Deluxe,10011,10,AC Quiet Room,Mind Healing Program,10
+Relaxation,Arthritis,AC,11009,11,Private Villa,Relaxation & Spa Package,11
+Relaxation,Stress,Private Villa,3207,6,Private Villa,Relaxation & Spa Package,7
+Yoga,Arthritis,AC,4314,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Yoga,None,Private Villa,11766,14,Non-AC Nature Room,Yoga & Meditation Retreat,14
+Treatment,Stress,Non-AC,10604,17,Deluxe Healing Room,Panchakarma Therapy,17
+Mental Wellness,BP,AC,2846,5,AC Quiet Room,Mind Healing Program,7
+Yoga,BP,Deluxe,4863,3,Non-AC Nature Room,Yoga & Meditation Retreat,7
+Mental Wellness,Stress,Private Villa,10560,12,AC Quiet Room,Mind Healing Program,12
+Mental Wellness,None,Private Villa,11354,21,AC Quiet Room,Mind Healing Program,21
+Treatment,None,Deluxe,3230,15,Deluxe Healing Room,Panchakarma Therapy,15
+Detox,BP,AC,5311,16,AC Wellness Room,Ayurvedic Detox Program,16
+Detox,Back Pain,AC,4257,3,AC Wellness Room,Ayurvedic Detox Program,7
+Mental Wellness,Arthritis,AC,6626,12,AC Quiet Room,Mind Healing Program,12
+Treatment,Stress,Private Villa,10534,9,Deluxe Healing Room,Panchakarma Therapy,9
+Relaxation,Diabetes,Non-AC,10664,17,Private Villa,Relaxation & Spa Package,17
+Treatment,Diabetes,Non-AC,6558,6,Deluxe Healing Room,Panchakarma Therapy,7
+Treatment,Arthritis,Deluxe,9084,19,Deluxe Healing Room,Panchakarma Therapy,19
+Treatment,None,Private Villa,8426,21,Deluxe Healing Room,Panchakarma Therapy,21
+Detox,Arthritis,AC,3651,8,AC Wellness Room,Ayurvedic Detox Program,8
+Treatment,Back Pain,Deluxe,4003,13,Deluxe Healing Room,Panchakarma Therapy,13
+Detox,Arthritis,Private Villa,5049,11,AC Wellness Room,Ayurvedic Detox Program,11
+Mental Wellness,None,AC,9167,16,AC Quiet Room,Mind Healing Program,16
+Mental Wellness,Back Pain,Deluxe,3624,3,AC Quiet Room,Mind Healing Program,7
+Detox,Stress,Non-AC,8921,18,AC Wellness Room,Ayurvedic Detox Program,18
+Detox,Stress,AC,3815,19,AC Wellness Room,Ayurvedic Detox Program,19
+Detox,BP,AC,3098,18,AC Wellness Room,Ayurvedic Detox Program,18
+Mental Wellness,Back Pain,Non-AC,6296,11,AC Quiet Room,Mind Healing Program,11
+Yoga,Arthritis,Deluxe,5068,16,Non-AC Nature Room,Yoga & Meditation Retreat,16
+Detox,Stress,Non-AC,2979,19,AC Wellness Room,Ayurvedic Detox Program,19
+Mental Wellness,None,Non-AC,10106,15,AC Quiet Room,Mind Healing Program,15
+Mental Wellness,Back Pain,Deluxe,8645,17,AC Quiet Room,Mind Healing Program,17
+Relaxation,Back Pain,Non-AC,6282,8,Private Villa,Relaxation & Spa Package,8
+Treatment,Diabetes,Private Villa,10811,18,Deluxe Healing Room,Panchakarma Therapy,18
+Relaxation,Stress,AC,4389,8,Private Villa,Relaxation & Spa Package,8
+Treatment,None,Private Villa,10284,9,Deluxe Healing Room,Panchakarma Therapy,9
+Detox,None,Private Villa,11746,4,AC Wellness Room,Ayurvedic Detox Program,7
+Mental Wellness,Arthritis,AC,3909,21,AC Quiet Room,Mind Healing Program,21
+Treatment,Back Pain,Non-AC,2703,4,Deluxe Healing Room,Panchakarma Therapy,7
+Relaxation,None,Private Villa,9688,12,Private Villa,Relaxation & Spa Package,12
+Detox,BP,AC,11106,11,AC Wellness Room,Ayurvedic Detox Program,11
+Treatment,None,Private Villa,7765,19,Deluxe Healing Room,Panchakarma Therapy,19
+Relaxation,None,Deluxe,3207,16,Private Villa,Relaxation & Spa Package,16
+Relaxation,Diabetes,Non-AC,5559,8,Private Villa,Relaxation & Spa Package,8
+Treatment,None,Private Villa,6993,14,Deluxe Healing Room,Panchakarma Therapy,14
+Relaxation,None,Deluxe,5177,7,Private Villa,Relaxation & Spa Package,7
+Detox,Stress,Private Villa,7461,17,AC Wellness Room,Ayurvedic Detox Program,17
+Mental Wellness,Arthritis,Private Villa,5483,20,AC Quiet Room,Mind Healing Program,20
+Yoga,None,Private Villa,2637,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Detox,Stress,Deluxe,2661,11,AC Wellness Room,Ayurvedic Detox Program,11
+Yoga,Diabetes,Non-AC,10656,13,Non-AC Nature Room,Yoga & Meditation Retreat,13
+Mental Wellness,BP,AC,9596,10,AC Quiet Room,Mind Healing Program,10
+Treatment,Back Pain,Non-AC,2619,18,Deluxe Healing Room,Panchakarma Therapy,18
+Relaxation,Diabetes,Private Villa,7631,8,Private Villa,Relaxation & Spa Package,8
+Mental Wellness,None,Private Villa,3832,14,AC Quiet Room,Mind Healing Program,14
